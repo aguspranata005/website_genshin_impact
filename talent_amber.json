@@ -1,0 +1,79 @@
+{
+    "talentamber": [
+        {
+            "talent-image": "Bow_Pyro.jpg",
+            "talent": "Sharpshooter",
+            "isi1": "Normal Attack",
+            "isi2": "Performs up to 5 consecutive shots with a bow.",
+            "isi3": "Charged Attack",
+            "isi4": "Perform a more precise Aimed Shot with increased DMG.While aiming, flames will accumulate on the arrowhead. A fully charged flaming arrow will deal Pyro DMG.",
+            "isi5": "Plunging Attack",
+            "isi6": "Fires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact."
+        },
+        {
+            "talent-image": "Talent_Fiery_Rain.png",
+            "talent": "Fiery Rain",
+            "isi1": "Fires off a shower of arrows, dealing continuous AoE Pyro DMG.",
+            "isi2": "",
+            "isi3": "",
+            "isi4": "",
+            "isi5": "",
+            "isi6": ""
+        },
+        {
+            "talent-image": "Talent_Explosive_Puppet.png",
+            "talent": "The ever-reliable Baron Bunny takes the stage.",
+            "isi1": "Baron Bunny",
+            "isi2": "Continuously taunts the enemy, drawing their fire.",
+            "isi3": "Baron Bunny's HP scales with Amber's Max HP.",
+            "isi4": "When destroyed or when its timer expires, Baron Bunny explodes, dealing AoE Pyro DMG.",
+            "isi5": "Hold",
+            "isi6": "Adjusts the throwing direction of Baron Bunny.",
+            "isi7": "The longer the button is held, the further the throw."
+        }
+    ],
+    "constellations": [
+        {
+            "talent-images": "amber_1.webp",
+            "talents": "One Arrow to Rule Them All",
+            "isi-1": "Fires 2 arrows per Aimed Shot. The second arrow deals 20% of the first arrow's DMG.",
+            "isi-2": "",
+            "isi-3": ""
+        },
+        {
+            "talent-images": "amber_2.webp",
+            "talents": "Bunny Triggered",
+            "isi-1": "Baron Bunny, new and improved! Hitting Baron Bunny's foot with a fully-charged Aimed Shot manually detonates it.",
+            "isi-2": "1. Unleashing Rite of Progeniture: Tectonic Tide consumes all stacks of Fatal Reckoning. Each stack of Fatal Reckoning consumed increases the DMG dealt by Fatal Blossoms and Rite of Progeniture: Tectonic Tide's burst DMG by 30% of Albedo's DEFExplosion via manual detonation deals 200% additional DMG.",
+            "isi-3": ""
+        },
+        {
+            "talent-images": "amber_3.webp",
+            "talents": "It Burns!",
+            "isi-1": "Increases the Level of Fiery Rain by 3.",
+            "isi-2": "Maximum upgrade level is 15.",
+            "isi-3": ""
+        },
+        {
+            "talent-images": "amber_4.webp",
+            "talents": "It's Not Just Any Doll...",
+            "isi-1": "Decreases Explosive Puppet's CD by 20%. Adds 1 additional charge.",
+            "isi-2": "",
+            "isi-3": ""
+        },
+        {
+            "talent-images": "amber_5.webp",
+            "talents": "It's Baron Bunny!",
+            "isi-1": "Increases the Level of Explosive Puppet by 3.",
+            "isi-2": "Maximum upgrade level is 15.",
+            "isi-3": ""
+        },
+        {
+            "talent-images": "amber_6.webp",
+            "talents": "Wildfire",
+            "isi-1": "Fiery Rain increases all party members Movement SPD by 15% and ATK by 15% for 10s.",
+            "isi-2": "",
+            "isi-3": ""
+        }
+    ]
+}

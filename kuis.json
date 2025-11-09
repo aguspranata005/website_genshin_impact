@@ -1,0 +1,24 @@
+{
+    "genshin": [
+        {
+            "category": "character",
+            "name": "Albedo",
+            "image": "Gambar/Albedo_Card.jpg",
+            "description": "A genius known as Kreideprinz, he is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius."
+        },
+
+        {
+            "category": "character",
+            "name": "Amber",
+            "image": "Gambar/Amber_Card.jpg",
+            "description": "Always energetic and full of life, Amber is the best — if only — Outrider of the Knights of Favonius."
+        },
+
+        {
+            "category": "character",
+            "name": "Furina",
+            "image": "Gambar/Furina_Card.jpg",
+            "description": "Absolute focus from the judgment stage, until the final applause is heard."
+        }
+    ]
+}
